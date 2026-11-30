@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d16">
+  <meta name="description" content="Antecipados para a White Neon Party de 30/12 no Tex Pub em Jundiaí.">
+  <title>White Neon Party | TEX PUB</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Outfit:wght@700;900&display=swap">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="./party.css">
+  <script defer src="./checkout.js"></script>
+</head>
+<body class="party">
+  <header class="party-header">
+    <a href="/" aria-label="Página inicial do Tex Pub"><img src="/assets/logo-tex-pub.png" alt="TEX PUB" width="118"></a>
+    <a href="/calendario/">Programação</a>
+  </header>
+  <main class="party-main">
+    <section aria-labelledby="party-title">
+      <p class="party-date"><time datetime="2026-12-30">Quarta, 30 de dezembro de 2026</time></p>
+      <h1 id="party-title">WHITE<br><span>NEON PARTY</span></h1>
+      <p class="party-details">Pré-Réveillon com DJ Fuzz</p>
+      <p>Traje branco</p>
+      <p>Tex Pub · Rua Culto à Ciência, 170 · Jundiaí</p>
+    </section>
+    <section class="party-checkout" aria-labelledby="checkout-title">
+      <h2 id="checkout-title">Ingresso antecipado</h2>
+      <ul class="party-lots">
+        <li><strong>1º lote · R$ 70</strong> em consumação <span>01 a 08/12</span></li>
+        <li><strong>2º lote · R$ 80</strong> em consumação <span>09 a 15/12</span></li>
+        <li><strong>3º lote · R$ 90</strong> em consumação <span>16 a 23/12</span></li>
+        <li><strong>Entrada no dia · R$ 100</strong> em consumação</li>
+      </ul>
+      <p>Todos os lotes antecipados incluem 1 chope Pilsen G por pessoa.</p>
+      <p>Grupos com mais de 10 pessoas ganham uma garrafa de espumante.</p>
+      <p id="checkout-pending" role="status">Vendas antecipadas de 01 a 23/12.</p>
+      <div id="checkout-options" hidden>
+        <p id="ticket-price"></p>
+        <details>
+          <summary>Pagar com Pix do Tex Pub</summary>
+          <img id="pix-qr" alt="QR Code Pix do Tex Pub" width="190" height="190">
+          <label for="pix-code">Pix Copia e Cola</label>
+          <input id="pix-code" readonly>
+          <button class="btn ghost" id="copy-pix" type="button">Copiar código Pix</button>
+          <p id="copy-status" role="status"></p>
+          <p>Envie o comprovante pelo WhatsApp para a equipe confirmar o ingresso.</p>
+          <a class="party-contact" href="https://wa.me/5511917481700?text=Oi%21%20Quero%20enviar%20o%20comprovante%20do%20Pix%20da%20White%20Neon%20Party.">Enviar comprovante</a>
+        </details>
+        <div id="mercado-pago-option" hidden>
+          <a class="btn primary" id="mercado-pago">Pagar com Mercado Pago</a>
+          <p>O pagamento é concluído no Mercado Pago.</p>
+        </div>
+        <p>Você também pode comprar seu antecipado no Tex Pub.</p>
+      </div>
+      <p><a class="party-contact" href="https://wa.me/5511917481700">Falar com o Tex Pub</a></p>
+    </section>
+  </main>
+</body>
+</html>

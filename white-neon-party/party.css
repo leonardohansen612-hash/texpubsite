@@ -1,0 +1,76 @@
+.party {
+  min-height: 100vh;
+  background: radial-gradient(ellipse at 15% 35%, #341b63, transparent 58%), #100d16;
+}
+.party-header, .party-main {
+  width: min(1120px, 88%);
+  margin-inline: auto;
+}
+.party-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 22px;
+  border-bottom: 1px solid #ffffff36;
+}
+.party-main {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: clamp(24px, 6vw, 88px);
+  align-items: center;
+  padding-block: clamp(48px, 10vw, 140px);
+}
+.party-date { color: #d9bcff; font-weight: 700; }
+.party h1 {
+  margin-bottom: 23px;
+  font-size: clamp(2.6rem, 7.4vw, 7rem);
+  font-weight: 900;
+  letter-spacing: -.065em;
+  line-height: .91;
+}
+.party h1 span { color: #c8a7ff; }
+.party-details { font-size: 1.25rem; font-weight: 700; }
+.party-checkout {
+  min-width: 0;
+  padding: clamp(20px, 4vw, 38px);
+  background: #181025;
+  border: 1px solid #a46cfb70;
+  border-radius: 16px;
+}
+.party-checkout h2 { font-size: clamp(1.65rem, 4vw, 2.5rem); }
+.party-checkout p { line-height: 1.5; }
+.party-contact { color: #dbc2ff; text-decoration: underline; text-underline-offset: 3px; }
+.party-checkout details { margin-bottom: 16px; }
+.party-checkout summary { cursor: pointer; padding-block: 12px; font-weight: 700; }
+.party-checkout img { margin-block: 12px; }
+.party-checkout label { display: block; margin-bottom: 6px; }
+.party-checkout input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  color: inherit;
+  background: #100d16;
+  border: 1px solid #ffffff70;
+  font-size: 16px;
+}
+.party-checkout button { cursor: pointer; color: inherit; background: transparent; }
+.party-checkout .primary { margin-bottom: 8px; }
+@media (max-width: 760px) {
+  .party-main { grid-template-columns: 1fr; }
+  .party h1 { font-size: clamp(2.6rem, 12.5vw, 5.5rem); }
+}
+
+.party-lots {
+  list-style: none;
+  margin: 0 0 18px;
+  padding: 0;
+}
+.party-lots li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  padding-block: 9px;
+  border-bottom: 1px solid #ffffff26;
+}
+.party-lots span { margin-left: auto; color: #dbc2ff; }
