@@ -9,8 +9,8 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Outfit:wght@700;900&display=swap">
   <link rel="stylesheet" href="/styles.css">
-  <link rel="stylesheet" href="./party.css">
-  <script defer src="./checkout.js"></script>
+  <link rel="stylesheet" href="./party.css?v=condicoes-1">
+  <script defer src="./checkout.js?v=condicoes-1"></script>
 </head>
 <body class="party">
   <header class="party-header">
@@ -22,20 +22,32 @@
       <p class="party-date"><time datetime="2026-12-30">Quarta, 30 de dezembro de 2026</time></p>
       <h1 id="party-title">WHITE<br><span>NEON PARTY</span></h1>
       <p class="party-details">Pré-Réveillon com DJ Fuzz</p>
-      <p>Traje branco</p>
+      <p>Das <time datetime="2026-12-30T19:00:00-03:00">19h de 30/12</time> à <time datetime="2026-12-31T01:00:00-03:00">1h de 31/12</time> · Traje branco</p>
       <p>Tex Pub · Rua Culto à Ciência, 170 · Jundiaí</p>
     </section>
     <section class="party-checkout" aria-labelledby="checkout-title">
       <h2 id="checkout-title">Ingresso antecipado</h2>
       <ul class="party-lots">
-        <li><strong>1º lote · R$ 70</strong> em consumação <span>01 a 08/12</span></li>
-        <li><strong>2º lote · R$ 80</strong> em consumação <span>09 a 15/12</span></li>
-        <li><strong>3º lote · R$ 90</strong> em consumação <span>16 a 23/12</span></li>
-        <li><strong>Entrada no dia · R$ 100</strong> em consumação</li>
+        <li><strong>1º lote · R$ 70</strong> <span>01 a 08/12</span></li>
+        <li><strong>2º lote · R$ 80</strong> <span>09 a 15/12</span></li>
+        <li><strong>3º lote · R$ 90</strong> <span>16 a 23/12</span></li>
+        <li><strong>Entrada no dia · R$ 100</strong></li>
       </ul>
-      <p>Todos os lotes antecipados incluem 1 chope Pilsen G por pessoa.</p>
+      <p>Todos os lotes antecipados incluem 1 chope Pilsen G por pessoa, sem descontar do crédito.</p>
       <p>Grupos com mais de 10 pessoas ganham uma garrafa de espumante.</p>
+      <section class="party-terms" aria-labelledby="terms-title">
+        <h3 id="terms-title">Condições de compra</h3>
+        <p><strong>Crédito para a festa:</strong> o valor integral do ingresso, antecipado ou na porta, vira crédito para usar em qualquer item do cardápio durante a White Neon Party.</p>
+        <p><strong>Cancelamento online:</strong> se mudar de ideia, você pode solicitar o cancelamento em até 7 dias corridos a partir da compra. A devolução é integral, sem desconto de tarifa, tanto no Pix quanto no cartão. Depois desse prazo, não há reembolso por desistência voluntária, preservados os direitos previstos em lei.</p>
+        <p><a class="party-contact" id="request-cancellation" href="https://wa.me/5511917481700?text=Oi%21%20Quero%20solicitar%20o%20cancelamento%20da%20minha%20compra%20online%20para%20a%20White%20Neon%20Party.">Solicitar cancelamento da compra pelo WhatsApp</a></p>
+      </section>
       <p id="checkout-pending" role="status">Vendas antecipadas de 01 a 23/12.</p>
+      <div id="checkout-consent" hidden>
+        <label class="party-consent" for="accept-terms">
+          <input id="accept-terms" type="checkbox" autocomplete="off" aria-controls="checkout-options">
+          <span>Li e aceito as condições de compra da White Neon Party.</span>
+        </label>
+      </div>
       <div id="checkout-options" hidden>
         <p id="ticket-price"></p>
         <details>
