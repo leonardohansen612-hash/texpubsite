@@ -44,7 +44,7 @@
 .party-checkout summary { cursor: pointer; padding-block: 12px; font-weight: 700; }
 .party-checkout img { margin-block: 12px; }
 .party-checkout label { display: block; margin-bottom: 6px; }
-.party-checkout input {
+.party-checkout input[readonly] {
   width: 100%;
   padding: 10px;
   margin-bottom: 12px;
@@ -74,3 +74,26 @@
   border-bottom: 1px solid #ffffff26;
 }
 .party-lots span { margin-left: auto; color: #dbc2ff; }
+
+.party-terms {
+  margin-block: 18px;
+  padding-block: 12px;
+  border-block: 1px solid #ffffff26;
+}
+.party-terms h3 { margin: 0; font-size: 1.15rem; }
+.party-checkout label.party-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding-block: 10px;
+  margin-bottom: 12px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+.party-consent input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  accent-color: #b38aff;
+}

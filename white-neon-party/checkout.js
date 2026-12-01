@@ -69,7 +69,7 @@ async function showCheckout() {
   await qr.decode();
 
   const price = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
-  document.querySelector('#ticket-price').textContent = checkout.label + ' · ' + price.format(checkout.price) + ' em consumação por pessoa';
+  document.querySelector('#ticket-price').textContent = checkout.label + ' · ' + price.format(checkout.price) + ' por pessoa';
   setMercadoPago(checkout.mercadoPagoUrl);
   const pixCode = document.querySelector('#pix-code');
   pixCode.value = checkout.pixCode;
@@ -85,7 +85,13 @@ async function showCheckout() {
     }
   });
 
-  document.querySelector('#checkout-options').hidden = false;
+  const consent = document.querySelector('#accept-terms');
+  const options = document.querySelector('#checkout-options');
+  consent.checked = false;
+  consent.addEventListener('change', () => {
+    options.hidden = !consent.checked;
+  });
+  document.querySelector('#checkout-consent').hidden = false;
   document.querySelector('#checkout-pending').hidden = true;
 }
 
