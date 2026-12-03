@@ -10,7 +10,6 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Outfit:wght@700;900&display=swap">
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="./party.css?v=condicoes-1">
-  <script defer src="./checkout.js?v=condicoes-1"></script>
 </head>
 <body class="party">
   <header class="party-header">
@@ -41,30 +40,10 @@
         <p><strong>Cancelamento online:</strong> se mudar de ideia, você pode solicitar o cancelamento em até 7 dias corridos a partir da compra. A devolução é integral, sem desconto de tarifa, tanto no Pix quanto no cartão. Depois desse prazo, não há reembolso por desistência voluntária, preservados os direitos previstos em lei.</p>
         <p><a class="party-contact" id="request-cancellation" href="https://wa.me/5511917481700?text=Oi%21%20Quero%20solicitar%20o%20cancelamento%20da%20minha%20compra%20online%20para%20a%20White%20Neon%20Party.">Solicitar cancelamento da compra pelo WhatsApp</a></p>
       </section>
-      <p id="checkout-pending" role="status">Vendas antecipadas de 01 a 23/12.</p>
-      <div id="checkout-consent" hidden>
-        <label class="party-consent" for="accept-terms">
-          <input id="accept-terms" type="checkbox" autocomplete="off" aria-controls="checkout-options">
-          <span>Li e aceito as condições de compra da White Neon Party.</span>
-        </label>
-      </div>
-      <div id="checkout-options" hidden>
-        <p id="ticket-price"></p>
-        <details>
-          <summary>Pagar com Pix do Tex Pub</summary>
-          <img id="pix-qr" alt="QR Code Pix do Tex Pub" width="190" height="190">
-          <label for="pix-code">Pix Copia e Cola</label>
-          <input id="pix-code" readonly>
-          <button class="btn ghost" id="copy-pix" type="button">Copiar código Pix</button>
-          <p id="copy-status" role="status"></p>
-          <p>Envie o comprovante pelo WhatsApp para a equipe confirmar o ingresso.</p>
-          <a class="party-contact" href="https://wa.me/5511917481700?text=Oi%21%20Quero%20enviar%20o%20comprovante%20do%20Pix%20da%20White%20Neon%20Party.">Enviar comprovante</a>
-        </details>
-        <div id="mercado-pago-option" hidden>
-          <a class="btn primary" id="mercado-pago">Pagar com Mercado Pago</a>
-          <p>O pagamento é concluído no Mercado Pago.</p>
-        </div>
-        <p>Você também pode comprar seu antecipado no Tex Pub.</p>
+      <div class="party-checkout-ready">
+        <p>Compre para uma ou mais pessoas em um único pedido. O pagamento é concluído no Mercado Pago.</p>
+        <a class="btn primary" id="checkout-online" href="https://tex-white-neon-checkout.pages.dev/white-neon-party/compra/">Comprar ingressos</a>
+        <p>Acompanhe o status no retorno do pagamento. Os nomes entram na lista da portaria após a aprovação.</p>
       </div>
       <p><a class="party-contact" href="https://wa.me/5511917481700">Falar com o Tex Pub</a></p>
     </section>
