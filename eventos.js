@@ -101,7 +101,7 @@ window.TEX_EVENTS = [
   },
   {
     "date": "2026-12-09",
-    "title": "Gincana",
+    "title": "Bingo",
     "type": "Jogos",
     "extra": [
       "NBA"
