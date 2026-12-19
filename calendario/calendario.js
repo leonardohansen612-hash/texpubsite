@@ -23,9 +23,10 @@ const addArrow = (link) => {
   svg.append(path); link.append(' ',svg);
 };
 const reserveLink = (event,cls) => {
-  const link = el('a',cls,'SOLICITAR RESERVA');
-  link.href = '/?evento=' + event.date + '#reserva';
-  link.setAttribute('aria-label','Solicitar reserva para ' + event.title + ' em ' + event.date.split('-').reverse().join('/'));
+  const isWhiteNeon = event.date === '2026-12-30' && event.type === 'Festa';
+  const link = el('a',cls,isWhiteNeon ? 'VER INGRESSOS' : 'SOLICITAR RESERVA');
+  link.href = isWhiteNeon ? '/white-neon-party/' : '/?evento=' + event.date + '#reserva';
+  link.setAttribute('aria-label',(isWhiteNeon ? 'Ver ingressos para ' : 'Solicitar reserva para ') + event.title + ' em ' + event.date.split('-').reverse().join('/'));
   addArrow(link);
   return link;
 };
